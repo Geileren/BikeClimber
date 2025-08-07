@@ -1,8 +1,8 @@
 #pragma once
 
 #include <Arduino.h>
-#include "Interfaces/IGyroConverter.h"
-#include "GY521.h"
+#include "Interfaces/IGyroConverter.hpp"
+#include "GY521.hpp"
 
 class GY521DataConverter : public IGyroConverter
 {

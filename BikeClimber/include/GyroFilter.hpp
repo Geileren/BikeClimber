@@ -1,7 +1,7 @@
 #pragma once
 
 #include <Arduino.h>
-#include "GY521DataConverter.h"
+#include "GY521DataConverter.hpp"
 
 class GyroFilter
 {

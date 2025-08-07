@@ -1,4 +1,4 @@
-#include "GY521DataConverter.h"
+#include "GY521DataConverter.hpp"
 
 // Calibration offsets found by testing the sensor (these are individual per sensor)
 #define GYRO_OFFSET_X -0.04

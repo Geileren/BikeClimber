@@ -1,4 +1,4 @@
-#include "GyroFilter.h"
+#include "GyroFilter.hpp"
 
 GyroFilter::GyroFilter(IGyroConverter &gyro)
     : gyro_(gyro)

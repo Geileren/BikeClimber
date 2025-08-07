@@ -1,4 +1,4 @@
-#include "GY521.h"
+#include "GY521.hpp"
 #include <Wire.h>
 #include <Arduino.h>
 
